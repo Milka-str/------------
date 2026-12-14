@@ -1,11 +1,19 @@
-let password = 'мойпароль';
+//let password = 'мойпароль';
 
-let UserPass = prompt('Введите пароль');
+//let UserPass = prompt('Введите пароль');
 
-if (UserPass === пароль) {
- console.log('Пароль введен верно');
+//if (UserPass === пароль) {
+// console.log('Пароль введен верно');
+//} else {
+// console.log('Пароль введен неправильно');
+//}
+
+//дз №2
+
+let с = 2;
+
+if (с > 0 && с < 10) {
+ console.log('Верно');
 } else {
- console.log('Пароль введен неправильно');
+ console.log('Неверно');
 }
-
-//дз №1
